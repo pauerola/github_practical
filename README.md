@@ -1,5 +1,5 @@
 # Calculator Project
-#### Pau Erola, 2025
+#### *Pau Erola, 2025*
 
 A simple Python calculator library for practicing GitHub workflows and team collaboration.
 
@@ -53,19 +53,24 @@ Here are some ideas for practicing Git and GitHub:
 
 ## Workflow example
 
-## 1. Clone a repository
+### 1. Clone a repository
 ```bash
 git clone https://github.com/username/repo-name.git
 cd repo-name
 ```
 
-## 2. Create and switch to a new branch
+Note that you cannot create a branch directly in someone else's repository if you're not a collaborator.
+However, on GitHub you can click "Fork" button to copy the repo to your account.
+
+
+### 2. Create and switch to a new branch
 ```bash
 git checkout -b feature-branch-name
 ```
 (This creates the branch and switches to it in one command)
 
-## 3. Make your edits
+
+### 3. Make your edits
 Edit the files using your text editor, then:
 
 ```bash
@@ -73,17 +78,20 @@ git status                    # See what files you changed
 git add .                     # Stage all changed files
 ```
 
-## 4. Commit your changes
+
+### 4. Commit your changes
 ```bash
 git commit -m "Add power function to calculator"
 ```
 
-## 5. Push the branch to GitHub
+
+### 5. Push the branch to GitHub
 ```bash
 git push origin feature-branch-name
 ```
 
-## 6. Merge into main branch
+
+### 6. Merge into main branch
 - Go to GitHub and click "Compare & pull request"
 - Add description and request review
 - Merge via the web interface
