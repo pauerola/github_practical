@@ -8,7 +8,7 @@ from calc_lib import add, subtract, multiply, divide
 
 
 print("Calculator Demo")
-print("=" * 40)
+print("=" * 30)
     
 # Addition
 result = add(10, 5)
