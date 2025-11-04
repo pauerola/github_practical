@@ -1,0 +1,31 @@
+"""
+Demo script showing how to use the calculator library.
+
+Pau Erola, 2025
+"""
+
+from calc_lib import add, subtract, multiply, divide
+
+
+print("Calculator Demo")
+print("=" * 40)
+    
+# Addition
+result = add(10, 5)
+print(f"10 + 5 = {result}")
+    
+# Subtraction
+result = subtract(10, 5)
+print(f"10 - 5 = {result}")
+    
+# Multiplication
+result = multiply(10, 5)
+print(f"10 × 5 = {result}")
+    
+# Division
+result = divide(10, 5)
+print(f"10 ÷ 5 = {result}")
+    
+print("=" * 40)
+print("All operations completed successfully!")
+
