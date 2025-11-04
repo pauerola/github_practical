@@ -9,10 +9,9 @@ from calc_lib import add, subtract, multiply, divide
 
 print("Calculator Demo")
 print("=" * 40)
-    
-# Addition
-result = add(10, 5)
-print(f"10 + 5 = {result}")
+print("=" * 40)
+print("=" * 40)
+print("=" * 40)
     
 # Subtraction
 result = subtract(10, 5)
@@ -26,6 +25,11 @@ print(f"10 × 5 = {result}")
 result = divide(10, 5)
 print(f"10 ÷ 5 = {result}")
     
+
+print("=" * 40)
+print("=" * 40)
+print("=" * 40)
+print("=" * 40)
 print("=" * 40)
 print("All operations completed successfully!")
 
